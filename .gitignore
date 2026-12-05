@@ -5,3 +5,4 @@ target/
 *.class
 backup/
 *.ser
+.env.particular

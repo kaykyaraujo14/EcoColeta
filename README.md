@@ -12,16 +12,16 @@ Pacote raiz: `br.edu.poo.m0001`. Projeto individual, desenvolvido com auxílio d
 
 ## Instalação e execução
 
-1. Extraia o ZIP ou clone o repositório e abra a pasta EcoColeta no IntelliJ IDEA.
-2. Abra o MySQL Workbench e conecte-se como root.
-3. Abra o arquivo banco.sql no Workbench. Antes de executar, substitua SUA_SENHA_AQUI por uma senha própria, sem salvar essa senha no arquivo do repositório. Execute o script.
-4. Copie o arquivo .env.example e renomeie a cópia para .env.
-5. No arquivo .env, informe a senha configurada para o usuário ecocoleta_local. Se o usuário já existir, utilize sua senha atual.
+1. Baixe ou clone o repositório e abra a pasta EcoColeta no IntelliJ IDEA.
+2. Inicie o MySQL Server e abra o MySQL Workbench como root.
+3. Abra o arquivo `banco.sql` e execute todo o script para criar o banco, as tabelas e o usuário de demonstração.
+4. Copie o arquivo `.env.example` e renomeie a cópia para `.env`.
+5. O arquivo contém uma configuração de demonstração pronta para testes locais. Caso o usuário já exista com outra senha, ajuste o `.env` conforme necessário.
 6. Configure o JDK 17 ou superior e sincronize as dependências do Maven.
-7. Abra src/main/java/br/edu/poo/m0001/Main.java e execute o método main.
+7. Abra `src/main/java/br/edu/poo/m0001/Main.java` e execute o método main.
 8. Verifique a mensagem "MySQL conectado!" e utilize as opções do menu.
 
-Nunca publique o arquivo .env ou senhas reais no GitHub.
+A conta de demonstração destina-se exclusivamente a testes locais com dados fictícios. Nunca publique o arquivo `.env` particular ou utilize a senha de demonstração em produção.
 
 ## Entidades e relacionamento
 

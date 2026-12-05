@@ -18,5 +18,6 @@ CREATE TABLE IF NOT EXISTS material (
  ponto_id INT NOT NULL,
  CONSTRAINT fk_material_ponto FOREIGN KEY (ponto_id) REFERENCES ponto_coleta(id) ON DELETE RESTRICT
 );
-CREATE USER IF NOT EXISTS 'ecocoleta_local'@'localhost' IDENTIFIED BY 'SUA_SENHA_AQUI';
-GRANT SELECT, INSERT, UPDATE, DELETE ON ecocoleta.* TO 'ecocoleta_local'@'localhost';
+CREATE USER IF NOT EXISTS 'ecocoleta_demo'@'localhost' IDENTIFIED BY 'EcoColetaDemo2026!';
+
+GRANT SELECT, INSERT, UPDATE, DELETE ON ecocoleta.* TO 'ecocoleta_demo'@'localhost';
